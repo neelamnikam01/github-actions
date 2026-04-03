@@ -1,0 +1,7 @@
+server:
+  port: 8082
+
+message: "Hello from PROD"
+logging:
+  level:
+    root: ERROR
