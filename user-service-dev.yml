@@ -1,0 +1,7 @@
+server:
+  port: 8081
+
+message: "Hello from DEV"
+logging:
+  level:
+    root: DEBUG
