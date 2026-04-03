@@ -1,0 +1,22 @@
+server:
+  port: 8082
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/order_dev
+    username: root
+    password: root
+
+message: "Order Service - DEV Environment"
+
+order:
+  discount:
+    percentage: 10
+
+feature:
+  expressDelivery:
+    enabled: true
+
+logging:
+  level:
+    root: DEBUG
