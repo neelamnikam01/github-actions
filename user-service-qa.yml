@@ -1,0 +1,7 @@
+server:
+  port: 8083
+
+message: "Hello from QA"
+logging:
+  level:
+    root: INFO
